@@ -5,6 +5,8 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bodyshadyy/nlp_project/blob/main/Practical.ipynb)
 
+📄 Full documentation: [NLP Documentation.pdf](NLP%20Documentation.pdf)
+
 ## 1. Problem
 
 Reading long articles takes time. This project makes a shorter version of an article by choosing its most important sentences. The sentences are copied from the article without rewriting (extractive summarization).
