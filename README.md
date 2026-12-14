@@ -1,6 +1,6 @@
 # Project 4: Text Summarizer
 
-**Student name:** شروق أحمد فاروق إبراهيم
+**Student names:** شروق أحمد فاروق إبراهيم، عبدالرحمن شادي
 **Course:** Advanced Machine Learning
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/bodyshadyy/nlp_project/blob/main/Practical.ipynb)
